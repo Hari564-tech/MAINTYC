@@ -352,7 +352,7 @@ export default function App() {
             </div>
           </div>
           <div className="pt-8 text-center text-gray-500 text-sm">
-            Â© 2023 TYC Innovation Hub. All rights reserved.
+            &copy; 2023 TYC Innovation Hub. All rights reserved.
           </div>
         </div>
       </footer>

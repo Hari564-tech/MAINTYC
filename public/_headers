@@ -15,6 +15,6 @@
 /*.json
   Cache-Control: public, max-age=3600, must-revalidate
 
-Do not cache API endpoints
+# Do not cache API endpoints
 /api/*
   Cache-Control: no-cache, no-store, must-revalidate
