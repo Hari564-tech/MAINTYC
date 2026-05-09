@@ -1,0 +1,20 @@
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# Cache static assets for 1 year
+/*.(css|js|png|jpg|jpeg|svg|ico|woff2?)
+  Cache-Control: public, max-age=31536000, immutable
+
+# Cache HTML for 1 hour
+/*.html
+  Cache-Control: public, max-age=3600, must-revalidate
+
+# Cache JSON for 1 hour
+/*.json
+  Cache-Control: public, max-age=3600, must-revalidate
+
+Do not cache API endpoints
+/api/*
+  Cache-Control: no-cache, no-store, must-revalidate

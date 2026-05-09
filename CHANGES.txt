@@ -1,0 +1,20 @@
+SEO Optimization Changes for TYC Organisation
+=====================
+
+Modified Files:
+  1. public/robots.txt - Added crawler rules, sitemap reference, disallow rules
+  2. public/sitemap.xml - Created XML sitemap with all main sections
+  3. public/index.html - Complete rewrite with meta tags, OG, Twitter, JSON-LD, manifest, favicon links
+  4. New assets in public/: manifest.xml, favicon.ico, apple-touch-icon.png, og-image.jpg, eshika-logo.svg, _headers, _redirects
+  5. src/App.tsx - Improved logo images (width, height, lazy loading, better alt text), added JSON-LD for BreadcrumbList and FAQPage
+
+Key SEO Improvements Achieved:
+  ? Technical SEO: robots.txt, sitemap.xml, clean HTML structure
+  ? On-Page SEO: Unique title tags, meta descriptions, natural keyword usage
+  ? Semantic SEO: JSON-LD Organization, BreadcrumbList, FAQPage schema markup
+  ? Performance: Lazy loading, width/height on images, Netlify caching headers
+
+Next Steps:
+  1. Deploy changes to Netlify (npm run build, then deploy dist folder)
+  2. Submit sitemap.xml to Google Search Console and Bing Webmaster Tools
+  3. Monitor performance and rankings, continue content optimization

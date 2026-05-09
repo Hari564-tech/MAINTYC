@@ -1,0 +1,11 @@
+# robots.txt for TYC Organisation
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://tycorganisation.netlify.app/sitemap.xml
+
+# Disallow admin and private paths
+Disallow: /admin/
+Disallow: /api/
+Disallow: /private/
